@@ -1,0 +1,24 @@
+[project]
+name = "mrs-core"
+dynamic = ["version"]
+description = "Vendor-neutral MR spectroscopy recon and LCModel plumbing shared by SpectroSurfer, bruker-mrs and cpb-mrs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/mrs_core/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mrs_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

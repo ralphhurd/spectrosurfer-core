@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+# No subject data, ever: this package is code only.
+*.7
+*.dcm
+*.nii
+*.nii.gz
+*.png
+*.pdf
