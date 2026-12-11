@@ -3,6 +3,8 @@ name = "mrs-core"
 dynamic = ["version"]
 description = "Vendor-neutral MR spectroscopy recon and LCModel plumbing shared by SpectroSurfer, bruker-mrs and cpb-mrs"
 readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24"]
 
